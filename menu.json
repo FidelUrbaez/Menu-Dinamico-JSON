@@ -1,0 +1,41 @@
+[
+    {
+        "titulo": "Inicio",
+    "contenido": "<div class=\"contenido-inicio\"><h2 class=\"titulo-inicio\">Inicio</h2><p class=\"texto-inicio\">Bienvenido a nuestra página principal. Aquí encontrarás las últimas novedades.</p><p class=\"texto-inicio\">Con recursos y herramientas para ayudarte a crecer.</p><img class=\"img-inicio\" src=\"https://cdn.aicad.es/asset/img/3/tipos-de-software-100.jpeg\" alt=\"\"></div>"
+
+    },
+    {
+        "titulo": "Servicios",
+        "submenus": [
+            {
+                "titulo": "Desarrollo Web",
+                "contenido": "<div class=\"contenido-servicio\"><h2 class=\"titulo-servicio\">Desarrollo Web</h2><p class=\"texto-servicio\">Ofrecemos soluciones personalizadas para tu presencia en línea.</p><p class=\"texto-servicio\">Desde sitios web informativos hasta tiendas en línea, tenemos la experiencia para llevar tu proyecto al siguiente nivel.</p><img class=\"img-servicio\" src=\"https://www.comunicare.es/wp-content/uploads/2021/12/desarrollo-web.jpg\" alt=\"\"></div>"
+            },
+            {
+                "titulo": "Diseño Gráfico",
+                "contenido": "<div class=\"contenido-servicio\"><h2 class=\"titulo-servicio\">Diseño Gráfico</h2><p class=\"texto-servicio\">Creamos logotipos y materiales visuales con identidad profesional.</p><p class=\"texto-servicio\">Nuestro equipo de diseñadores trabaja contigo para reflejar la esencia de tu marca.</p><img class=\"img-servicio\" src=\"https://en.camaradesevilla.com/wp-content/uploads/sites/2/2023/06/DisenoGrafico03.jpg\" alt=\"\"></div>"
+            },
+            {
+                "titulo": "Marketing Digital",
+                "contenido": "<div class=\"contenido-servicio\"><h2 class=\"titulo-servicio\">Marketing Digital</h2><p class=\"texto-servicio\">Ayudamos a tu marca a crecer con estrategias efectivas.</p><p class=\"texto-servicio\">Desde la gestión de redes sociales hasta campañas de publicidad en línea, tenemos las herramientas para impulsar tu negocio.</p><img class=\"img-servicio\" src=\"https://www.nextibs.com/wp-content/uploads/2024/06/la-importancia-del-marketing-digital-para-negocios-locales.png\" alt=\"\"></div>"
+            }
+        ]
+    },
+    {
+        "titulo": "Productos",
+        "submenus": [
+            {
+                "titulo": "Software",
+                "contenido": "<div class=\"contenido-producto\"><h2 class=\"titulo-producto\">Software</h2><p class=\"texto-producto\">Desarrollamos sistemas a medida para tu negocio.</p><p class=\"texto-producto\">Nuestro equipo de expertos crea soluciones eficientes y escalables que se adaptan a tus necesidades específicas.</p><img class=\"img-producto\" src=\"https://www.northware.mx/wp-content/uploads/2025/02/Desarrollo-de-Software-a-la-Medida-Gran-Oportunidad-para-la-Transformacion-Digital.jpg\" alt=\"\"></div>"
+            },
+            {
+                "titulo": "Aplicaciones",
+                "contenido": "<div class=\"contenido-producto\"><h2 class=\"titulo-producto\">Aplicaciones</h2><p class=\"texto-producto\">Apps móviles innovadoras para Android e iOS.</p><p class=\"texto-producto\">Diseñamos y desarrollamos aplicaciones que ofrecen experiencias de usuario excepcionales y funcionalidades avanzadas.</p><img class=\"img-producto\" src=\"https://www.comunicare.es/wp-content/uploads/2021/08/como-disenar-aplicaciones-web.png\" alt=\"\"></div>"
+            }
+        ]
+    },
+    {
+        "titulo": "Contacto",
+    "contenido": "<section class=\"contacto\"><h2 class=\"h2-centado\">Contáctanos</h2><div class=\"contacto-container\"><div class=\"formulario-contacto\"><form id=\"formulario-contacto\"><div class=\"campo-grupo\"><label for=\"nombre\">Nombre:</label><input type=\"text\" id=\"nombre\" name=\"nombre\" required></div><div class=\"campo-grupo\"><label for=\"email\">Correo electrónico:</label><input type=\"email\" id=\"email\" name=\"email\" required></div><div class=\"campo-grupo\"><label for=\"telefono\">Teléfono (opcional):</label><input type=\"tel\" id=\"telefono\" name=\"telefono\"></div><div class=\"campo-grupo\"><label for=\"mensaje\">Mensaje:</label><textarea id=\"mensaje\" name=\"mensaje\" rows=\"4\" required></textarea></div><button type=\"submit\" class=\"bottom\">Enviar Mensaje</button></form></div><div class=\"info-contacto\"><h3>Información de Contacto</h3><div class=\"contacto-detalles\"><p><strong>Teléfono:</strong> +1 (809) 123-4567</p><p><strong>Email:</strong> info@rmsolucion.com</p><p><strong>Horarios:</strong></p><ul><li>Lunes a Viernes: 8:00 AM - 6:00 PM</li><li>Sábados: 9:00 AM - 4:00 PM</li><li>Domingos: Cerrado</li></ul></div></div></div></section>"
+    }
+]
